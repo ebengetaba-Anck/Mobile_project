@@ -22,15 +22,15 @@ Voir la [documentation complète](application_console/README.md).
 
 Coffre-fort privé pour photos et selfies, verrouillé par empreinte digitale. L'accès à la galerie ou la prise de photo nécessite une validation biométrique. Les photos sont stockées dans un dossier chiffré et l'application se verrouille automatiquement après une période d'inactivité configurable.
 
-**Fonctionnalités :**
+Fonctionnalités :
 - Galerie cachée protégée par empreinte digitale
 - Prise de photo sécurisée via CameraX (Preview + ImageCapture)
 - Stockage chiffré avec `EncryptedFile` (androidx.security)
 - Verrouillage automatique après inactivité (ex: 30 secondes)
 
-**Capteurs utilisés :** Capteur d'empreinte digitale · Caméra frontale
+Capteurs utilisés : Capteur d'empreinte digitale · Caméra frontale
 
-**Stack :** Kotlin · Android · BiometricPrompt · CameraX · EncryptedFile (androidx.security)
+Stack : Kotlin · Android · BiometricPrompt · CameraX · EncryptedFile (androidx.security)
 
 ---
 
